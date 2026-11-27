@@ -2,6 +2,8 @@
 
 Provenance audit for AI-assisted empirical research. Three layers that together address what happens when reasoning agents help with empirical work and the resulting decision graph needs to be made legible to a referee.
 
+**Companion article:** [A Pre-Analysis Plan for Your Coding Agent](https://tooearlytosay.com/research/methodology/pre-analysis-plan-coding-agent/) on [Too Early To Say](https://tooearlytosay.com)
+
 The name is from Andrew Gelman's "garden of forking paths." Every empirical analysis walks past decision points that never appear in the final manuscript. When the research assistant is human, those decisions live in the researcher's head. When the research assistant is an AI agent, the decisions are written down automatically in the session log. The three-layer architecture introduced in v0.2 has been hardened through two follow-on releases: sub-estimator fingerprinting (v0.3) and a structured SPEC-LEDGER contract with a pluggable audit (v1.0). The v1.0 capability section below describes what the audit reads.
 
 ## The three layers
